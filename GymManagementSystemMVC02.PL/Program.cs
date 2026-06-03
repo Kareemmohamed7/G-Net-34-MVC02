@@ -7,11 +7,17 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 
-#region Services
+//#region Services
+////builder.Services.AddScoped<IPlanRepository , MockRepository>();
+//builder.Services.AddScoped<IPlanRepository, PlanRepository>();
+//#endregion
+
+
+#region Service
 //builder.Services.AddScoped<IPlanRepository , MockRepository>();
 builder.Services.AddScoped<IPlanRepository, PlanRepository>();
-
 #endregion
+
 
 var app = builder.Build();
 
